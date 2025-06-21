@@ -3,6 +3,8 @@ from flask_mail import Mail, Message
 import os
 from dotenv import load_dotenv
 
+import utils.transport
+import utils.session
 # Load environment variables
 load_dotenv()
 

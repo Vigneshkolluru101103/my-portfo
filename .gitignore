@@ -1,5 +1,5 @@
-.env
 __pycache__/
 *.pyc
-.env.local
 .env.*.local 
+config.bat
+node_modules
